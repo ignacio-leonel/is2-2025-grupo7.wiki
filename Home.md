@@ -103,9 +103,9 @@ Cada semana tiene su propia página en la wiki para detallar objetivos, avances 
 | [Semana 7](./Semana-7) | 🌐 Integración de Jinja2 para interfaz web <br> 📄 Creación de plantillas y rutas web básicas |
 | [Semana 8](./Semana-8) | 💾 Formularios web para movimientos <br> 🧪 Validación y manejo de formularios |
 | [Semana 9](./Semana-9) | 📊 Módulo de alertas/reportes (HTML o CSV) <br> ✅ Navegación entre vistas (productos/movimientos/reportes) <br> 🧪 Pruebas backend y formularios |
-| [Semana 10](./Semana-10) | 🐳 Dockerización del backend y base de datos <br> 🔁 CI/CD local o simulado con GitHub Actions |
-| [Semana 11](./Semana-11) | 🎨 Mejoras UI/UX con CSS y recursos estáticos <br> 📝 Ayuda contextual y navegación sencilla <br> 📘 Refactor técnico |
-| [Semana 12](./Semana-12) | 📦 Cierre: documentación, README, video demo opcional <br> 🔄 Retrospectiva y presentación final |
+| [Semana10](./Semana-10) | 🐳 Dockerización del backend y base de datos <br> 🔁 CI/CD local o simulado con GitHub Actions |
+| [Semana11](./Semana-11) | 🎨 Mejoras UI/UX con CSS y recursos estáticos <br> 📝 Ayuda contextual y navegación sencilla <br> 📘 Refactor técnico |
+| [Semana12](./Semana-12) | 📦 Cierre: documentación, README, video demo opcional <br> 🔄 Retrospectiva y presentación final |
 
 ---
 ### 📖 Recomendación
